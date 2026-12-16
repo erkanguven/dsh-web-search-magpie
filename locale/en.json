@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie web search",
+    "description": "Adds a web search provider backed by the embedded Magpie engine. Manage search sources in Magpie's Model workbench: Settings → Models → Web search → Search APIs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

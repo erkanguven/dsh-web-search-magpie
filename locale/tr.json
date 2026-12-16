@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie web araması",
+    "description": "Gömülü Magpie motorunu kullanan bir web arama sağlayıcısı ekler. Arama kaynaklarını Magpie'nin Model workbench girişinden yönetin: Settings → Models → Web search → Search APIs.",
+    "detail": "docs/DETAIL.md"
+  }
+}
