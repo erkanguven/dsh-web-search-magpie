@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-search-magpie",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Web search provider for DeepSeek Harness backed by the embedded Magpie engine and its configured search APIs.",
   "license": "MIT",
@@ -41,10 +41,10 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-web": "^0.3.0-rc.1"
+    "@deepseek-ai/dsh-web": "^0.3.0-rc.1 || ^0.4.0-rc.1"
   },
   "engines": {
     "node": ">=22",
-    "dsh": "^0.3.0-rc.1"
+    "dsh": "^0.3.0-rc.1 || ^0.4.0-rc.1"
   }
 }
